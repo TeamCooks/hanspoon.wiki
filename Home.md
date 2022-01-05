@@ -1,4 +1,4 @@
-# HanSpoon
+# 🥄 HanSpoon
 spoonacular 사이트를 클론 코딩하며 개선하는 프로젝트에 대한 기록입니다.
 
 ## 팀 소개
