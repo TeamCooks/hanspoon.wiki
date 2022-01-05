@@ -5,13 +5,13 @@ spoonacular 사이트를 클론 코딩하며 개선하는 프로젝트에 대한
 
 | 팀장 | 팀원 | 팀원 | 팀원 |
 |---|---|---|---|
-| 박태준 | 이효원 | 이한결 | 서혜연 |
+| [박태준](https://github.com/joker77z) | [서혜연](https://github.com/skojphy) | [이한결](https://github.com/hanana1253) | [이효원](https://github.com/hhhyyo) |
 
 ## 기능 요구사항
 - 역할별 기능 요구사항 문서
 
 ## 컨벤션
-- 컨벤션 문서
+- [컨벤션 문서](https://github.com/TeamCooks/HanSpoon/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AC%B8%EC%84%9C)
 
 ## 데일리 스크럼
 - 하루 작업 끝난 후(?) 10분 내외로 진행
