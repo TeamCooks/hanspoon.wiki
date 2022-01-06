@@ -8,7 +8,7 @@ spoonacular 사이트를 클론 코딩하며 개선하는 프로젝트에 대한
 | [박태준](https://github.com/joker77z) | [서혜연](https://github.com/skojphy) | [이한결](https://github.com/hanana1253) | [이효원](https://github.com/hhhyyo) |
 
 ## 기능 요구사항
-- 역할별 기능 요구사항 문서
+- [역할별 기능 요구사항 문서](https://github.com/TeamCooks/HanSpoon/wiki/%EC%97%AD%ED%95%A0%EB%B3%84-%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AC%B8%EC%84%9C)
 
 ## 컨벤션
 - [컨벤션 문서](https://github.com/TeamCooks/HanSpoon/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AC%B8%EC%84%9C)
