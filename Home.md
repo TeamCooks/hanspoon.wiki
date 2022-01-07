@@ -5,7 +5,8 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 
 | 팀장 | 팀원 | 팀원 | 팀원 |
 |---|---|---|---|
-| [박태준](https://github.com/joker77z) | [서혜연](https://github.com/skojphy) | [이한결](https://github.com/hanana1253) | [이효원](https://github.com/hhhyyo) |
+|[박태준]|[서혜연]|[이한결]|[이효원]|
+|   [@joker77z](https://github.com/joker77z) | [@skojphy](https://github.com/skojphy) | [@hanana1253](https://github.com/hanana1253) | [@hhhyyo](https://github.com/hhhyyo) |
 
 ## 기능 요구사항
 - [역할별 기능 요구사항 문서](https://github.com/TeamCooks/HanSpoon/wiki/%EC%97%AD%ED%95%A0%EB%B3%84-%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AC%B8%EC%84%9C)
