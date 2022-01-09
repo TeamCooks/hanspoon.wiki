@@ -89,6 +89,11 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 
 <br>
 
+## 프로토타입
+![프로토타입 바로가기](https://www.figma.com/file/N8zrExj0sqqvJjp9dphg0b/HAN-SPOON?node-id=70%3A262)
+
+<br>
+
 ## 🌍 UseCase
 <details>
 <summary>UseCase 확인하기</summary>
@@ -99,20 +104,42 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 </div>
 </details>
 
+<br>
+
+## 📚 사용 기술
+html5
+css3
+javascript
+react
+create-react-app
+sass
+context-api
+classNames, propTypes
 
 <br>
 
 ## 🛠 권장사양
 - IE를 지원하지 않으며 크롬 브라우저 사용을 권장합니다.
 
+<br>
 
 ## 🪄 컨벤션
 - [컨벤션 문서](https://github.com/TeamCooks/HanSpoon/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AC%B8%EC%84%9C)
 
 <br>
 
+## 📅 전체일정
+- Sprint1(1/10 ~ 1/14)
+  - 
+- Sprint2(1/17 ~ 1/21)
+  - 
+- Sprint3(1/24 ~ 1/28)
+  - 
+
+<br>
+
 ## 🎯 데일리 스크럼
-- 하루 작업 끝난 후(?) 10분 내외로 진행
+- 하루 작업 끝난 후 10분 내외로 진행
 - 매일 그 날 한 일과 앞으로 해결해야할 부분들의 의견을 나눈 기록
 
 ||월|화|수|목|금|
