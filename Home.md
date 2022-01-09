@@ -107,14 +107,14 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <br>
 
 ## 📚 사용 기술
-html5
-css3
-javascript
-react
-create-react-app
-sass
-context-api
-classNames, propTypes
+- html5
+- css3
+- javascript
+- react
+- create-react-app
+- sass
+- context-api
+- classNames, propTypes
 
 <br>
 
@@ -129,12 +129,27 @@ classNames, propTypes
 <br>
 
 ## 📅 전체일정
-- Sprint1(1/10 ~ 1/14)
-  - 
-- Sprint2(1/17 ~ 1/21)
-  - 
-- Sprint3(1/24 ~ 1/28)
-  - 
+<details>
+<summary>Sprint1(1/10 ~ 1/14)</summary>
+<div markdown="1">
+- 
+
+</div>
+</details>
+<details>
+<summary>Sprint2(1/17 ~ 1/21)</summary>
+<div markdown="1">
+- 
+
+</div>
+</details>
+<details>
+<summary>Sprint3(1/24 ~ 1/28)</summary>
+<div markdown="1">
+- 
+
+</div>
+</details>
 
 <br>
 
