@@ -90,7 +90,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <br>
 
 ## 프로토타입
-![프로토타입 바로가기](https://www.figma.com/file/N8zrExj0sqqvJjp9dphg0b/HAN-SPOON?node-id=70%3A262)
+[프로토타입 바로가기](https://www.figma.com/file/N8zrExj0sqqvJjp9dphg0b/HAN-SPOON?node-id=70%3A262)
 
 <br>
 
