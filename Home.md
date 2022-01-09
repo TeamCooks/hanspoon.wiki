@@ -129,31 +129,16 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <br>
 
 ## 📅 전체일정
-<details>
-<summary>Sprint1(1/10 ~ 1/14)</summary>
-<div markdown="1">
+### Sprint1(1/10 ~ 1/14)
 - 환경설정
 - 구조 설계
 - 마크업
 
-</div>
-</details>
-<details>
-
-<summary>Sprint2(1/17 ~ 1/21)</summary>
-<div markdown="1">
+### Sprint2(1/17 ~ 1/21)
 - 기본 기능 구현
 
-</div>
-</details>
-<details>
-
-<summary>Sprint3(1/24 ~ 1/28)</summary>
-<div markdown="1">
+### Sprint3(1/24 ~ 1/28)
 - 구현 완료
-
-</div>
-</details>
 
 <br>
 
