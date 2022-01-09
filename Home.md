@@ -129,7 +129,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <summary>UseCase 확인하기</summary>
 <div markdown="1">
 
-![유스케이스](https://media.discordapp.net/attachments/928164228647505981/928935809518800896/unknown.png?width=942&height=1007)
+![유스케이스](https://cdn.discordapp.com/attachments/928164228647505981/929726844125732904/useCase.png)
 
 </div>
 </details>
