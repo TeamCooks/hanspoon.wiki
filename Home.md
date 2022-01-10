@@ -15,35 +15,6 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 ## ✨ HanSpoon 프로젝트를 시작한 이유
 1) 관리되지 않은 느낌을 주는 허술한 디자인의 [기존 spoonacular 사이트](https://spoonacular.com/)  
 🌟 디자인을 개선해서 생동감을 주는 사이트로 바꿔보자
-
-<details>
-<summary>spoonacular - 메인 비주얼</summary>
-<div markdown="1">
-
-![spoonacular1](https://cdn.discordapp.com/attachments/873453092870422559/929921080796258304/2022-01-10_11.12.03.png)
-
-</div>
-</details>
-
-<details>
-<summary>spoonacular - 제품 리스트 페이지</summary>
-<div markdown="1">
-
-![spoonacular2](https://cdn.discordapp.com/attachments/873453092870422559/929921240389525504/2022-01-10_11.14.47.png)
-
-</div>
-</details>
-
-<details>
-<summary>spoonacular - 상세 페이지</summary>
-<div markdown="1">
-
-![spoonacular3](https://cdn.discordapp.com/attachments/873453092870422559/929926755773468762/spoonacular.com_recipes_mexican-quinoa-bowl-1646941_1.png)
-
-</div>
-</details>
-
-
 2) 동작하지 않는 기능들이 있어서 전반적인 사이트 신뢰성이 떨어졌다.  
 🌟 기능을 정상 작동하게 하여 사이트 신뢰성을 올려보자
 
