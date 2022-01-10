@@ -38,7 +38,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <summary>spoonacular - 상세 페이지</summary>
 <div markdown="1">
 
-![spoonacular3](https://cdn.discordapp.com/attachments/873453092870422559/929926092716904499/spoonacular.com_recipes_mexican-quinoa-bowl-1646941.png)
+![spoonacular3](https://cdn.discordapp.com/attachments/873453092870422559/929926755773468762/spoonacular.com_recipes_mexican-quinoa-bowl-1646941_1.png)
 
 </div>
 </details>
