@@ -17,7 +17,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 🌟 디자인을 개선해서 생동감을 주는 사이트로 바꿔보자
 
 <details>
-<summary>spoonacular1</summary>
+<summary>spoonacular - 메인 비주얼</summary>
 <div markdown="1">
 
 ![spoonacular1](https://cdn.discordapp.com/attachments/873453092870422559/929921080796258304/2022-01-10_11.12.03.png)
@@ -26,10 +26,19 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 </details>
 
 <details>
-<summary>spoonacular2</summary>
+<summary>spoonacular - 제품 리스트 페이지</summary>
 <div markdown="1">
 
 ![spoonacular2](https://cdn.discordapp.com/attachments/873453092870422559/929921240389525504/2022-01-10_11.14.47.png)
+
+</div>
+</details>
+
+<details>
+<summary>spoonacular - 상세 페이지</summary>
+<div markdown="1">
+
+![spoonacular3](https://cdn.discordapp.com/attachments/873453092870422559/929926092716904499/spoonacular.com_recipes_mexican-quinoa-bowl-1646941.png)
 
 </div>
 </details>
