@@ -129,7 +129,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 <summary>UseCase 확인하기</summary>
 <div markdown="1">
 
-![유스케이스](https://cdn.discordapp.com/attachments/928164228647505981/929726844125732904/useCase.png)
+![유스케이스](https://media.discordapp.net/attachments/928164228647505981/930108221560082462/unknown.png?width=924&height=961)
 
 </div>
 </details>
@@ -161,15 +161,13 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 
 ## 📅 전체일정
 ### Sprint1(1/10 ~ 1/14)
-- 환경설정
-- 구조 설계
-- 마크업
+- 전역 상태 관리가 필요없는 기본 API호출만 홈, 검색결과, 상세 페이지만 구현
 
 ### Sprint2(1/17 ~ 1/21)
-- 기본 기능 구현
+- 인증관련 구현으로 접근 가능한 곳, 불가능 한 곳을 나누고 DB연결
 
 ### Sprint3(1/24 ~ 1/28)
-- 구현 완료
+- 오류 검수, 추가 기능 구현, 리팩토링
 
 <br>
 
