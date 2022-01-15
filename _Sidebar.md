@@ -1,7 +1,7 @@
 ## 1. 홈
 **[홈으로 바로가기](https://github.com/TeamCooks/hanspoon/wiki)**
 
-## 2. 스크럼
+## 2. 데일리 스크럼 회고록
 - [1/14](https://github.com/TeamCooks/hanspoon/wiki/1-14-Scrum)
 
 ## 3. 스프린트 회고록
