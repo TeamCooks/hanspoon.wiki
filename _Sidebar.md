@@ -1,7 +1,5 @@
 ## 1. 홈
 **[홈으로 바로가기](https://github.com/TeamCooks/hanspoon/wiki)**
-
-[ 홈에서 설명하고 있는 주제 ]
 - 프로젝트 소개
 - 팀 소개
 - HanSpoon 프로젝트를 시작한 이유
