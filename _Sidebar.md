@@ -5,7 +5,7 @@
 - [1/14](https://github.com/TeamCooks/hanspoon/wiki/1-14-Scrum)
 
 ## 3. 스프린트 회고록
-- week1
+- [Sprint1](https://github.com/TeamCooks/hanspoon/wiki/Sprint1-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ## 4. 기술 공유
 [기술공유 바로가기](https://github.com/TeamCooks/hanspoon/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
