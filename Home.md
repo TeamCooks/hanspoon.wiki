@@ -6,7 +6,7 @@ spoonacular 사이트 문제점을 분석하고 개선하는 프로젝트에 대
 ## 🎓 팀 소개
 
 | 팀장 | 팀원 | 팀원 | 팀원 |
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 |   [박태준](https://github.com/joker77z) | [서혜연](https://github.com/skojphy) | [이한결](https://github.com/hanana1253) | [이효원](https://github.com/hhhyyo) |
 | <img src="https://avatars.githubusercontent.com/joker77z" width="100"> | <img src="https://avatars.githubusercontent.com/skojphy" width="100"> | <img src="https://avatars.githubusercontent.com/hanana1253" width="100"> | <img src="https://avatars.githubusercontent.com/hhhyyo" width="100"> |
 
