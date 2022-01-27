@@ -6,6 +6,8 @@
 - [1/19](https://github.com/TeamCooks/hanspoon/wiki/1.19-Scrum)
 - [1/20](https://github.com/TeamCooks/hanspoon/wiki/1.20-Scrum)
 - [1/21](https://github.com/TeamCooks/hanspoon/wiki/1.21-Scrum)
+- [1/27](https://github.com/TeamCooks/hanspoon/wiki/1.27-Scrum)
+
 
 ## 3. 스프린트 회고록
 - [Sprint1](https://github.com/TeamCooks/hanspoon/wiki/Sprint1-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
